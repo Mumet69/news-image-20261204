@@ -183,6 +183,35 @@ function sun(x, y, w, h) {
   for (let i = 0; i < 3; i++)
     line(x + 6, y + h - 26 - i * 12, x + w - 6, y + h - 26 - i * 12, BLUE, 4);
 }
+function mall(x, y, w, h) {
+  disc(x + 70, y + 18, 12, GREY);
+  disc(x + 98, y + 8, 10, GREY);
+  rect(x + 30, y + 50, w - 60, h - 64, BLUE);
+  tri(x + 30, y + 50, x + w / 2, y + 18, x + w - 30, y + 50, RED);
+  rect(x + 48, y + 70, 30, 22, PAPER);
+  rect(x + 108, y + 70, 30, 22, PAPER);
+  rect(x + 168, y + 70, 30, 22, PAPER);
+  rect(x + 48, y + 112, 30, 22, PAPER);
+  rect(x + 168, y + 112, 30, 22, PAPER);
+  line(x + 118, y + 50, x + 132, y + 92, INK, 4);
+  line(x + 132, y + 92, x + 120, y + 128, INK, 4);
+  line(x + 120, y + 128, x + 138, y + 168, INK, 4);
+  rect(x + 30, y + h - 14, w - 60, 14, INK);
+}
+function train(x, y, w, h) {
+  rect(x + 10, y + 18, w - 20, 8, INK);
+  rect(x + 10, y + 26, w - 20, 44, RED);
+  rect(x + 24, y + 36, 36, 20, PAPER);
+  rect(x + 80, y + 36, 36, 20, PAPER);
+  rect(x + 136, y + 36, 36, 20, PAPER);
+  rect(x + 192, y + 36, 36, 20, PAPER);
+  rect(x + 10, y + 62, w - 20, 6, GOLD);
+  disc(x + 50, y + 80, 10, INK);
+  disc(x + w / 2, y + 80, 10, INK);
+  disc(x + w - 50, y + 80, 10, INK);
+  disc(x + w - 16, y + 48, 6, GOLD);
+  rect(x, y + 94, w, 4, INK);
+}
 function panel(x, y, w, h) {
   rect(x, y, w, h, [255, 255, 255]);
   rect(x, y, w, 4, RED);
@@ -195,12 +224,18 @@ rect(24, 22, 976, 3, INK);
 drawText("THE DAILY WORLD", 24 + Math.floor((976 - textW("THE DAILY WORLD", 8)) / 2), 44, 8, INK);
 drawText("FRIDAY 4 DECEMBER 2026", 24 + Math.floor((976 - textW("FRIDAY 4 DECEMBER 2026", 6)) / 2), 116, 6, RED);
 rect(24, 168, 976, 3, INK);
-panel(24, 184, 976, 268);
-kicker("ECONOMY - UNITED STATES", 380, 206);
-drawText("US JOBS REPORT", 380, 228, 6, INK);
-drawText("DUE TODAY", 380, 276, 6, INK);
-para("NOVEMBER PAYROLLS OUT AT 8:30 ET. LAST BIG TEST BEFORE THE FED MEETS DEC 8-9.", 380, 336, 3, INK, 580, 28);
-bars(48, 216, 300, 200);
+panel(24, 184, 640, 268);
+kicker("WAR IN UKRAINE", 328, 206);
+drawText("KYIV MOURNS", 328, 228, 4, INK);
+drawText("MALL DEAD", 328, 276, 4, INK);
+para("CITY MOURNS 13 KILLED IN TWO DAYS OF STRIKES.", 328, 336, 3, INK, 304, 28);
+mall(48, 216, 260, 200);
+panel(680, 184, 296, 268);
+bars(696, 196, 264, 90);
+kicker("ECONOMY - US", 696, 296);
+drawText("US JOBS DUE", 696, 316, 4, INK);
+drawText("TODAY", 696, 360, 4, INK);
+para("PAYROLLS OUT AT 8:30 ET.", 696, 404, 3, INK, 264, 22);
 function story(x, y, w, pic, kick, head, sub) {
   panel(x, y, w, 252);
   pic(x + 16, y + 10, w - 32, 104);
@@ -212,9 +247,9 @@ story(24, 468, 304, parliament, "INDIA", "WOMEN'S BILLS PASS", "RAJYA SABHA VOTE
 story(348, 468, 304, (x, y, w, h) => globe(x + w / 2, y + 52, 46, BLUE), "MIDDLE EAST", "UAE QUITS SUDAN QUAD", "UAE LEAVES GROUP ON SUDAN.");
 story(672, 468, 304, (x, y, w, h) => globe(x + w / 2, y + 52, 46, RED), "UNITED NATIONS", "UN APPEALS $2.8BN AID", "GUTERRES SEEKS $2.8BN AID.");
 story(24, 736, 304, quake, "DISASTER", "QUAKE HITS TURKEY", "MAGNITUDE 5.5 IN CORUM.");
-story(348, 736, 304, chess, "SPORT", "CHESS: GAME 9 TODAY", "SINDAROV LEADS 5-3 IN GENEVA.");
+story(348, 736, 304, train, "ASIA - 44-YEAR FIRST", "KIM RETURNS HOME", "XI-KIM PLEDGE DEEPER TIES.");
 story(672, 736, 304, sun, "CLIMATE", "EL NINO RECORD PEAK", "STRONGEST EVER. PEAK DEC-JAN.");
-const foot = "7 STORIES - ONE DAY - FRIDAY 4 DECEMBER 2026";
+const foot = "8 STORIES - ONE DAY - FRIDAY 4 DECEMBER 2026";
 drawText(foot, Math.floor((W - textW(foot, 2)) / 2), 998, 2, GREY);
 const out = process.env.MAKEFUN_OUTPUT_DIR || "out";
 fs.mkdirSync(out, { recursive: true });

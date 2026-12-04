@@ -29,3 +29,19 @@ scheduled events on 4 Dec itself. All are presented exactly as reported,
 with no invented numbers.
 
 Image shows "FRIDAY 4 DECEMBER 2026" and one panel per story above.
+
+## Revision — 4 Dec 2026 ~07:45 WIB (round 2)
+
+8. WAR / UKRAINE — LEAD. Kyiv holds a day of mourning on Friday
+   4 Dec for 13 killed in two days of Russian strikes (Mayor
+   Klitschko). The 3 Dec daytime strike hit the Oazis mall in
+   Obolon: 4 killed there, 23 wounded. Sources: Reuters/AP 3 Dec,
+   Kyiv Independent, weltpuls.ch (mourning declared for 4 Dec).
+   Panel wording keeps the strike dated honestly via the 4 Dec
+   mourning day; no casualty figure is presented as a 4 Dec event.
+9. ASIA / DIPLOMACY — Kim Jong Un returns home Friday 4 Dec after
+   his first state visit to China in 44 years; Kim and Xi pledged
+   deeper ties. Sources: Reuters 4 Dec (KCNA), Yonhap.
+DROPPED: chess Game 9 (weakest panel, niche sport). US jobs moved
+from lead to side panel, still "due today" (report lands 8:30 ET,
+after this revision; no outcome invented).
